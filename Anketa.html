@@ -1,1 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <title>Anketa</title>
+  <style>
+    body { font-family: sans-serif; margin: 40px; }
+    .poll { max-width: 400px; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+    button { margin-top: 15px; padding: 8px 16px; }
+  </style>
+</head>
+<body>
+  <div class="poll">
+    <h2 id="question">Otázka: Chcete přes víkend spíš ❓🤔✍🏾</h2>
 
+    <form id="pollForm">
+      <label>
+        <input type="radio" name="answer" value="A">
+        👠 – Romantiku
+      </label><br>
+      <label>
+        <input type="radio" name="answer" value="B">
+        ❗🖕🏾😂 – Satiru
+      </label><br>
+      <label>
+        <input type="radio" name="answer" value="C">
+        🖕🏾🛸👽 – UFO a 🟡 v 🌾
+      </label><br>
+
+      <button type="button" onclick="submitPoll()">Odeslat hlas</button>
+    </form>
+
+    <p id="result"></p>
+  </div>
+
+</body>
+</html>
